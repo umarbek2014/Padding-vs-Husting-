@@ -1,0 +1,32 @@
+.p{
+  text-align: center;
+}
+
+
+h1 {
+    background-color: #311313;
+    color: white;
+    width: 391px;
+    height: 49px;
+    margin-left: 459px;
+}
+
+body {
+    background-color: #2A5D5A;  
+}
+
+
+.content {
+    background-color: black;
+    width: 540px;
+    height: 310px;
+    padding: 20px;
+    margin-left: 350px;
+    border: 8px solid red;
+}
+
+.content p {
+    background-color: #1FE8B7;
+    padding: 20px;
+    width: 500px;
+}
